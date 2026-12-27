@@ -3,6 +3,8 @@
 # Handles API MCP server
 
 [![Handles API MCP connector](https://glama.ai/mcp/connectors/io.github.handlesapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.handlesapi/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-handlesapi-mcp-9bc51aee/badge.svg)](https://www.tensorblock.co/mcp/servers/github-handlesapi-mcp-9bc51aee)
+
 
 The Handles API MCP server gives Claude, Cursor, VS Code and any other [Model Context Protocol](https://modelcontextprotocol.io) client direct access to public data from X (Twitter), Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn companies. It is one hosted remote server, `https://api.handlesapi.com/mcp`, that you authenticate with your own [Handles API](https://handlesapi.com) key and that spends the same credits as the REST API. This repository holds ready-to-copy configuration for each client, the tool list, and small scripts for calling the server by hand.
 
